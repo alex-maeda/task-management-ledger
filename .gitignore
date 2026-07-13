@@ -1,0 +1,28 @@
+# --- Backend (.NET) ---
+bin/
+obj/
+*.user
+.vs/
+
+# SQLite database (created on first run)
+*.db
+*.db-shm
+*.db-wal
+
+# --- Frontend (Node) ---
+node_modules/
+dist/
+*.local
+
+# --- Logs ---
+*.log
+npm-debug.log*
+
+# --- Take-home task documents, not part of the deliverable ---
+*.pdf
+
+# --- Editors / OS / local tooling ---
+.vscode/
+.idea/
+.DS_Store
+.claude/
